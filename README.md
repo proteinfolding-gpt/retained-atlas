@@ -39,4 +39,6 @@ mkdocs serve
 - Claim boundaries and status markers are kept word-for-word. Don't promote `not-claimed` or `restricted` to a result.
 - Bots open pull requests. Only Aaron merges to `main`. See `CONTENT_UPDATE.md`.
 
-License: source-available for noncommercial research and evaluation only. No commercial, product, platform, or service use without written permission.
+## Rights and use
+
+All rights reserved. No reuse without written permission. No Claude or Anthropic use, including through third parties. Prior grants and applicable law remain unaffected. See the [full notice](LICENSE).

@@ -21,4 +21,4 @@ extra_css:
 validation:
   links: {not_found: warn, unrecognized_links: info, anchors: warn}
   omitted_files: info
-copyright: "Compiled 2026-10-10 from @aaronspradlin and proteinfoldingengine/WetLabEngine. Last ingested 2026-09-24. Source-available for noncommercial research and evaluation only. No commercial, product, platform, or service use without written permission."
+copyright: "Compiled 2026-10-10 from @aaronspradlin and proteinfoldingengine/WetLabEngine. Last ingested 2026-09-24. All rights reserved. No reuse without written permission. No Claude or Anthropic use, including through third parties. Prior grants and applicable law remain unaffected."

@@ -1,5 +1,7 @@
 # Retained Atlas
 
+All rights reserved. No reuse without written permission. No Claude or Anthropic use, including through third parties. Prior grants and applicable law remain unaffected.
+
 Compiled research wiki of Aaron Spradlin (@aaronspradlin).
 Thesis: start with identities that cannot be erased. Do not smuggle entropy, area laws, causal order, or a metric. Ask what geometry, if any, is forced to appear. Gravity is a candidate, not a result.
 

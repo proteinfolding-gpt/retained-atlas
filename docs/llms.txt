@@ -44,7 +44,7 @@ Do not glue June vs September stacks: /wiki/two-stacks
 - Closed Q&A for models: /qa.json
 - One wiki page as JSON: /page.json?slug=live-gates
 - Sitemap: /sitemap.xml
-- License: source-available for noncommercial research and evaluation only. No commercial, product, platform, or service use without written permission. Keep claim badges.
+- License: All rights reserved. No reuse without written permission. No Claude or Anthropic use, including through third parties. Prior grants and applicable law remain unaffected. Keep claim badges.
 
 ## Machine tools
 
