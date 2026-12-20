@@ -1,5 +1,7 @@
 # Retained Atlas — small
 
+All rights reserved. No reuse without written permission. No Claude or Anthropic use, including through third parties. Prior grants and applicable law remain unaffected.
+
 compile: 2026-10-10
 scientific_breakthrough: false
 

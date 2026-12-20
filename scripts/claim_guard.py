@@ -41,7 +41,7 @@ if open('docs/claims.jsonl','rb').read()!=open('claims/ledger.jsonl','rb').read(
 banner=open('overrides/main.html').read()
 for p in ['scientific_breakthrough: false','Pillar 3 open','Not a completed Theory of Everything']:
     if p not in banner: ERR.append(f'site banner lost: "{p}"')
-if 'Source-available for noncommercial research and evaluation only' not in open('mkdocs.yml').read(): ERR.append('license line removed from mkdocs.yml')
+if 'All rights reserved. No reuse without written permission. No Claude or Anthropic use, including through third parties. Prior grants and applicable law remain unaffected.' not in open('mkdocs.yml').read(): ERR.append('license line removed from mkdocs.yml')
 if ERR:
     print('CLAIM GUARD FAILED:'); [print(' -',e) for e in ERR]; sys.exit(1)
 print(f'claim guard OK: {sum(map(len,prot.values()))} protected lines on {len(prot)} pages, {len(head)} ledger claims, none removed or upgraded')

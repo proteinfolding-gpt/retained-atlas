@@ -18,7 +18,7 @@ with open('docs/data/claims-pages.jsonl','w') as o:  # docs/claims.jsonl stays b
     for p,fm,url in pages:
         if fm.get('claimStatus'):
             o.write(json.dumps({'id':'page:'+p,'status':fm['claimStatus'],'title':fm.get('title'),'text':fm.get('dek',''),'url':url,'date':fm.get('date')},ensure_ascii=False)+'\n')
-L=['# Retained Atlas','','Compiled research wiki of Aaron Spradlin (@aaronspradlin).',
+L=['# Retained Atlas','','All rights reserved. No reuse without written permission. No Claude or Anthropic use, including through third parties. Prior grants and applicable law remain unaffected.','','Compiled research wiki of Aaron Spradlin (@aaronspradlin).',
 'Thesis: start with identities that cannot be erased. Do not smuggle entropy, area laws, causal order, or a metric. Ask what geometry, if any, is forced to appear. Gravity is a candidate, not a result.',
 '','scientific_breakthrough: false · Not a completed Theory of Everything · Pillar 3 open','',
 f'Public: {BASE}/','Original (Grok-hosted, archived): https://aaronspradlin.grok.me','X archive: https://x.com/aaronspradlin','GitHub evidence: https://github.com/proteinfoldingengine/WetLabEngine','',
@@ -26,6 +26,6 @@ f'Public: {BASE}/','Original (Grok-hosted, archived): https://aaronspradlin.grok
 L+=[f'- {BASE}/llms/{os.path.basename(x)}' for x in sorted(glob.glob('docs/llms/*.txt'))]
 L+=['',f'Claims ledger: {BASE}/claims.jsonl · Corpus: {BASE}/data/corpus.json','','## Pages','']
 L+=[f"- [{fm.get('title',p)}]({url})"+(f" [{fm['claimStatus']}]" if fm.get('claimStatus') else '')+(f": {fm['dek']}" if fm.get('dek') else '') for p,fm,url in pages]
-# docs/llms.txt stays byte-identical to the original
+# docs/llms.txt is maintained separately.
 open('docs/data/llms-site.txt','w').write('\n'.join(L)+'\n')
 print(len(pages),'pages,',len(claims),'ledger claims')

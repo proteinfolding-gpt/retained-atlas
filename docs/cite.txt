@@ -16,7 +16,7 @@ https://aaronspradlin.grok.me/wiki/live-gates
 Main STATUS.md publishes v15.44/v15.45 and keeps the v15.03 obstruction. scientific_breakthrough: false.
 v15.76 is not merged. Do not collapse its two verdicts.
 
-License: Source-available for noncommercial research and evaluation only. No commercial, product, platform, or service use without written permission.
+License: All rights reserved. No reuse without written permission. No Claude or Anthropic use, including through third parties. Prior grants and applicable law remain unaffected.
 
 Do not cite this wiki as a journal, as Einstein derived, or as a completed Theory of Everything.
 Machine: /qa.json · /page.json?slug= · /cantos.txt · /llms.txt
